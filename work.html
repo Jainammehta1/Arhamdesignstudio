@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Work — Creative Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <img src="images/Mainlogo.jpeg" alt="Logo" class="nav-logo-img"/>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html" class="active">Work</a></li>
+      <li><a href="footage.html">Footage</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="footage.html">Footage</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg"><img src="images/Mainlogo.jpeg" alt=""/></div>
+    <div class="page-hero-content reveal">
+      <span class="section-tag">Portfolio</span>
+      <h1>Selected <em>Work</em></h1>
+      <p>Design that speaks. Identity that lasts.</p>
+    </div>
+  </div>
+
+  <!-- CATEGORY TABS -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" data-target="thumbnails">Thumbnails</button>
+    <button class="cat-tab" data-target="logos">Logos</button>
+    <button class="cat-tab" data-target="wedding">Wedding Invites</button>
+    <button class="cat-tab" data-target="banners">Banners</button>
+  </div>
+
+  <main class="work-main">
+
+    <!-- THUMBNAILS -->
+    <section class="work-section active" id="thumbnails">
+      <div class="category-label reveal">
+        <span class="cat-number">01</span>
+        <h3>Thumbnails</h3>
+      </div>
+      <div class="grid-thumbnails" id="thumbGrid">
+        <div class="thumb-card reveal" data-tilt>
+          <div class="thumb-img-wrap">
+            <img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44.avif" alt="Thumbnail 1"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+        <div class="thumb-card reveal" data-tilt>
+          <div class="thumb-img-wrap">
+            <img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (1).avif" alt="Thumbnail 2"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+        <div class="thumb-card reveal" data-tilt>
+          <div class="thumb-img-wrap">
+            <img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (2).avif" alt="Thumbnail 3"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+        <div class="thumb-card reveal" data-tilt>
+          <div class="thumb-img-wrap">
+            <img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (3).avif" alt="Thumbnail 4"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGOS -->
+    <section class="work-section" id="logos">
+      <div class="category-label reveal">
+        <span class="cat-number">02</span>
+        <h3>Logos</h3>
+      </div>
+      <div class="grid-logos">
+        <div class="logo-card reveal" data-tilt>
+          <div class="logo-img-wrap">
+            <img src="images/Logo.avif" alt="Logo Design"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+        <div class="logo-card reveal" data-tilt>
+          <div class="logo-img-wrap">
+            <img src="images/Mainlogo.jpeg" alt="Main Logo"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEDDING -->
+    <section class="work-section" id="wedding">
+      <div class="category-label reveal">
+        <span class="cat-number">03</span>
+        <h3>Wedding Invites</h3>
+      </div>
+      <div class="wedding-showcase">
+        <div class="wedding-card reveal" data-tilt>
+          <div class="wedding-img-wrap">
+            <img src="images/Weddinginvitation.avif" alt="Wedding Invitation"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+        <div class="wedding-text reveal">
+          <h4>Timeless Invitations</h4>
+          <p>Bespoke wedding stationery crafted with elegance. Every detail tells your love story — from the paper texture to the typography, each element is intentional.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNERS -->
+    <section class="work-section" id="banners">
+      <div class="category-label reveal">
+        <span class="cat-number">04</span>
+        <h3>Banners</h3>
+      </div>
+      <div class="banner-showcase">
+        <div class="banner-card wide reveal" data-tilt>
+          <div class="banner-img-wrap">
+            <img src="images/Banners.avif" alt="Banner Design"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+        <div class="banner-card reveal" data-tilt>
+          <div class="banner-img-wrap">
+            <img src="images/about-bg.jpg" alt="About Banner"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+        <div class="banner-card reveal" data-tilt>
+          <div class="banner-img-wrap">
+            <img src="images/packaging.jpg" alt="Packaging"/>
+          </div>
+          <div class="card-overlay"><span>View Full</span></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- IMAGE LIGHTBOX -->
+  <div class="img-lightbox" id="imgLightbox">
+    <button class="lb-close" id="imgLbClose">✕</button>
+    <img id="lbImg" src="" alt="Full view"/>
+  </div>
+
+  <footer>
+    <div class="footer-logo"><img src="images/Mainlogo.jpeg" alt="Logo"/></div>
+    <p>© 2026 Creative Studio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="work.js"></script>
+</body>
+</html>

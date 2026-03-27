@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Footage Maestro — Creative Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body class="dark-page">
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav id="navbar" class="dark-nav">
+    <a href="index.html" class="nav-logo">
+      <img src="images/Mainlogo.jpeg" alt="Logo" class="nav-logo-img"/>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="footage.html" class="active">Footage</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="mobile-menu dark-mobile" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="footage.html">Footage</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero dark-hero">
+    <div class="page-hero-bg"><img src="images/Mainlogo.jpeg" alt=""/></div>
+    <div class="page-hero-content reveal">
+      <span class="section-tag light-tag">Motion</span>
+      <h1 class="light-h1">Footage <em>Maestro</em></h1>
+      <p class="light-p">A curated reel of motion work — ads, scripts, and brand films.</p>
+    </div>
+  </div>
+
+  <!-- VIDEO GRID -->
+  <section class="footage-section">
+    <div class="video-grid" id="videoGrid"></div>
+  </section>
+
+  <!-- VIDEO LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose">✕</button>
+    <div class="lb-inner">
+      <video id="lbVideo" controls playsinline></video>
+      <div class="lb-info">
+        <h3 id="lbTitle"></h3>
+        <span id="lbTag"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="dark-footer">
+    <div class="footer-logo"><img src="images/Mainlogo.jpeg" alt="Logo"/></div>
+    <p>© 2026 Creative Studio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="footage.js"></script>
+</body>
+</html>

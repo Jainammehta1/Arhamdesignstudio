@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arham Design Studio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <img src="images/Mainlogo.jpeg" alt="Arham Design Studio" class="nav-logo-img"/>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#footage">Footage</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero">Home</a>
+      <a href="#work">Work</a>
+      <a href="#footage">Footage</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-bg-logo"><img src="images/Mainlogo.jpeg" alt=""/></div>
+    <div id="particles"></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal-hero">Arham Design Studio</p>
+      <h1 class="hero-title">
+        <span class="hl">Where</span>
+        <span class="hl accent">Creativity</span>
+        <span class="hl">Meets Craft</span>
+      </h1>
+      <p class="hero-sub reveal-hero" style="animation-delay:1.1s">Packaging · Thumbnails · Logos · Banners · Wedding Invites · Motion</p>
+      <div class="hero-btns reveal-hero" style="animation-delay:1.3s">
+        <a href="#work" class="cta-btn">Our Work <span>↓</span></a>
+        <a href="#footage" class="cta-btn outline">Watch Footage</a>
+      </div>
+    </div>
+    <div class="scroll-indicator"><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Packaging Design</span><span class="dot">✦</span>
+      <span>Thumbnail Design</span><span class="dot">✦</span>
+      <span>Logo Design</span><span class="dot">✦</span>
+      <span>Wedding Invites</span><span class="dot">✦</span>
+      <span>Banner Design</span><span class="dot">✦</span>
+      <span>Motion Graphics</span><span class="dot">✦</span>
+      <span>Brand Identity</span><span class="dot">✦</span>
+      <span>Packaging Design</span><span class="dot">✦</span>
+      <span>Thumbnail Design</span><span class="dot">✦</span>
+      <span>Logo Design</span><span class="dot">✦</span>
+      <span>Wedding Invites</span><span class="dot">✦</span>
+      <span>Banner Design</span><span class="dot">✦</span>
+      <span>Motion Graphics</span><span class="dot">✦</span>
+      <span>Brand Identity</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT STUDIO ===== -->
+  <section id="studio-intro" class="studio-intro">
+    <div class="studio-intro-inner">
+      <div class="studio-text reveal">
+        <span class="section-tag">Who We Are</span>
+        <h2>Arham <em>Design Studio</em></h2>
+        <p>We are a creative design studio that transforms ideas into powerful visual experiences. From packaging that tells a story to logos that define identity — every pixel we craft is intentional, strategic, and built to leave a lasting impression.</p>
+        <p>Our work spans across packaging design, thumbnails, wedding invitations, banners, logos, and motion graphics — all under one roof.</p>
+        <a href="#work" class="cta-btn" style="margin-top:28px;display:inline-flex">Explore Our Work →</a>
+      </div>
+      <div class="studio-logo-wrap reveal">
+        <div class="studio-logo-ring">
+          <img src="images/Mainlogo.jpeg" alt="Arham Design Studio Logo"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES GRID ===== -->
+  <section class="services-section">
+    <div class="section-header reveal">
+      <span class="section-tag">What We Do</span>
+      <h2>Our <em>Services</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="sc-icon">📦</div>
+        <h4>Packaging Design</h4>
+        <p>Creativity meets functionality to create unforgettable packaging experiences that tell your brand story.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="sc-icon">🎨</div>
+        <h4>Thumbnail Design</h4>
+        <p>Eye-catching thumbnails that boost engagement and drive clicks for YouTubers, streamers, and creators.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="sc-icon">💍</div>
+        <h4>Wedding Invites</h4>
+        <p>Exquisite custom wedding invitations that capture the essence of your love story with artistic creativity.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="sc-icon">🖼</div>
+        <h4>Banner Design</h4>
+        <p>Stunning custom banners that capture your brand essence with creativity and precision.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="sc-icon">✦</div>
+        <h4>Logo Design</h4>
+        <p>Unique and impactful logos that define your brand identity and resonate with your target audience.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="sc-icon">🎬</div>
+        <h4>Motion Graphics</h4>
+        <p>Compelling motion work — ads, scripts, and brand films that move your audience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUR WORK ===== -->
+  <section id="work">
+    <div class="section-header reveal">
+      <span class="section-tag">Portfolio</span>
+      <h2>Our <em>Work</em></h2>
+      <p class="section-desc">Click any category to explore the full collection.</p>
+    </div>
+
+    <!-- WORK CATEGORY CARDS -->
+    <div class="work-categories">
+      <div class="wcat-card reveal" data-category="thumbnails">
+        <div class="wcat-img"><img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44.avif" alt="Thumbnails"/></div>
+        <div class="wcat-info"><h3>Thumbnails</h3><p>High-impact designs that drive clicks</p><span class="wcat-cta">View All →</span></div>
+      </div>
+      <div class="wcat-card reveal" data-category="logos">
+        <div class="wcat-img"><img src="images/Logo.avif" alt="Logos"/></div>
+        <div class="wcat-info"><h3>Logos</h3><p>Brand identities that define you</p><span class="wcat-cta">View All →</span></div>
+      </div>
+      <div class="wcat-card reveal" data-category="wedding">
+        <div class="wcat-img"><img src="images/Weddinginvitation.avif" alt="Wedding Invites"/></div>
+        <div class="wcat-info"><h3>Wedding Invites</h3><p>Timeless stationery for your big day</p><span class="wcat-cta">View All →</span></div>
+      </div>
+      <div class="wcat-card reveal" data-category="banners">
+        <div class="wcat-img"><img src="images/Banners.avif" alt="Banners"/></div>
+        <div class="wcat-info"><h3>Banners</h3><p>Bold visuals that command attention</p><span class="wcat-cta">View All →</span></div>
+      </div>
+      <div class="wcat-card reveal" data-category="packaging">
+        <div class="wcat-img"><img src="images/packaging.jpg" alt="Packaging"/></div>
+        <div class="wcat-info"><h3>Packaging</h3><p>Designs that tell your product story</p><span class="wcat-cta">View All →</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK OVERLAY MODAL ===== -->
+  <div class="work-overlay" id="workOverlay">
+    <div class="wo-header">
+      <button class="wo-close" id="woClose">✕ Close</button>
+      <h2 id="woTitle"></h2>
+      <p id="woDesc"></p>
+    </div>
+    <div class="wo-grid" id="woGrid"></div>
+  </div>
+
+  <!-- ===== PACKAGING SECTION ===== -->
+  <section id="packaging" class="packaging-section">
+    <div class="pkg-inner">
+      <div class="pkg-text reveal">
+        <span class="section-tag">Packaging Design</span>
+        <h2>Packaging That <em>Tells a Story</em></h2>
+        <p>Our packaging design isn't just about wrapping a product — it's about telling a story, building a brand, and making a lasting impression on your customers. We combine creativity with functionality to create unforgettable packaging experiences.</p>
+        <ul class="pkg-list">
+          <li>✦ Custom box & label design</li>
+          <li>✦ Brand-aligned color systems</li>
+          <li>✦ Print-ready files</li>
+          <li>✦ 3D mockup previews</li>
+        </ul>
+      </div>
+      <div class="pkg-img reveal">
+        <img src="images/packaging.jpg" alt="Packaging Design"/>
+        <div class="pkg-badge">Premium Packaging</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== THUMBNAILS SHOWCASE ===== -->
+  <section class="showcase-section" id="thumbnails-showcase">
+    <div class="section-header reveal">
+      <span class="section-tag">Thumbnails</span>
+      <h2>Designs That <em>Drive Clicks</em></h2>
+      <p class="section-desc">Eye-catching thumbnails for YouTubers, streamers, and content creators.</p>
+    </div>
+    <div class="thumb-masonry">
+      <div class="tm-card reveal" data-img="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44.avif">
+        <img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44.avif" alt="Thumbnail 1"/>
+        <div class="tm-overlay"><span>View Full</span></div>
+      </div>
+      <div class="tm-card reveal" data-img="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (1).avif">
+        <img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (1).avif" alt="Thumbnail 2"/>
+        <div class="tm-overlay"><span>View Full</span></div>
+      </div>
+      <div class="tm-card reveal" data-img="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (2).avif">
+        <img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (2).avif" alt="Thumbnail 3"/>
+        <div class="tm-overlay"><span>View Full</span></div>
+      </div>
+      <div class="tm-card reveal" data-img="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (3).avif">
+        <img src="images/Thumbnails/wixagency_front_view_floating_one_3D_element_of_heart_icon_in_s_dd17aaf2-92d9-4274-8bae-44 (3).avif" alt="Thumbnail 4"/>
+        <div class="tm-overlay"><span>View Full</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOGOS + WEDDING + BANNERS ROW ===== -->
+  <section class="multi-showcase">
+    <!-- LOGOS -->
+    <div class="ms-block reveal">
+      <div class="ms-label"><span class="section-tag">Logos</span><h3>Brand <em>Identity</em></h3></div>
+      <div class="ms-grid logos-grid">
+        <div class="ms-card" data-img="images/Logo.avif"><img src="images/Logo.avif" alt="Logo"/><div class="tm-overlay"><span>View</span></div></div>
+        <div class="ms-card" data-img="images/Mainlogo.jpeg"><img src="images/Mainlogo.jpeg" alt="Main Logo"/><div class="tm-overlay"><span>View</span></div></div>
+      </div>
+    </div>
+    <!-- WEDDING -->
+    <div class="ms-block reveal">
+      <div class="ms-label"><span class="section-tag">Wedding Invites</span><h3>Timeless <em>Elegance</em></h3></div>
+      <div class="ms-grid wedding-grid">
+        <div class="ms-card tall" data-img="images/Weddinginvitation.avif"><img src="images/Weddinginvitation.avif" alt="Wedding Invite"/><div class="tm-overlay"><span>View</span></div></div>
+      </div>
+    </div>
+    <!-- BANNERS -->
+    <div class="ms-block reveal">
+      <div class="ms-label"><span class="section-tag">Banners</span><h3>Bold <em>Visuals</em></h3></div>
+      <div class="ms-grid banners-grid">
+        <div class="ms-card wide" data-img="images/Banners.avif"><img src="images/Banners.avif" alt="Banner"/><div class="tm-overlay"><span>View</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTAGE MAESTRO ===== -->
+  <section id="footage" class="footage-section">
+    <div class="footage-bg-logo"><img src="images/Mainlogo.jpeg" alt=""/></div>
+    <div class="section-header reveal">
+      <span class="section-tag light-tag">Motion</span>
+      <h2 class="light-h2">Footage <em>Maestro</em></h2>
+      <p class="section-desc light-p">A curated reel of motion work — ads, scripts, and brand films.</p>
+    </div>
+    <div class="video-grid" id="videoGrid"></div>
+  </section>
+
+  <!-- VIDEO LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose">✕</button>
+    <div class="lb-inner">
+      <video id="lbVideo" controls playsinline></video>
+      <div class="lb-info"><h3 id="lbTitle"></h3><span id="lbTag"></span></div>
+    </div>
+  </div>
+
+  <!-- IMAGE LIGHTBOX -->
+  <div class="img-lightbox" id="imgLightbox">
+    <button class="lb-close" id="imgLbClose">✕</button>
+    <img id="lbImg" src="" alt=""/>
+  </div>
+
+  <!-- ===== ABOUT / COFOUNDER ===== -->
+  <section id="about" class="about-section">
+    <div class="section-header reveal">
+      <span class="section-tag">The Team</span>
+      <h2>Meet the <em>Cofounder</em></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img-ring">
+          <img src="images/bhaumik.jpg" alt="Bhaumik — Cofounder"/>
+        </div>
+        <div class="about-img-badge">Co-Founder</div>
+      </div>
+      <div class="about-text reveal">
+        <h3>Bhaumik</h3>
+        <p class="about-role">Co-Founder, Arham Design Studio</p>
+        <p>A passionate creative with a vision to make design accessible, impactful, and unforgettable. Bhaumik co-founded Arham Design Studio with the belief that every brand — big or small — deserves world-class design.</p>
+        <p>From crafting intricate wedding invitations to building bold brand identities, Bhaumik brings strategic thinking and artistic precision to every project.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Projects</span></div>
+          <div class="stat"><span class="stat-num">6</span><span class="stat-label">Services</span></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Passion</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BRANDS TRUST US ===== -->
+  <section class="brands-section">
+    <div class="section-header reveal">
+      <span class="section-tag">Clients</span>
+      <h2>Brands That <em>Trust Us</em></h2>
+    </div>
+    <div class="brands-marquee">
+      <div class="brands-track">
+        <span>SeQr</span><span>Jaipur Marathon</span><span>Oud Oil</span><span>Deluxe Box</span><span>Mist Spray</span><span>Loop x YE</span>
+        <span>SeQr</span><span>Jaipur Marathon</span><span>Oud Oil</span><span>Deluxe Box</span><span>Mist Spray</span><span>Loop x YE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact-section">
+    <div class="contact-bg-logo"><img src="images/Mainlogo.jpeg" alt=""/></div>
+    <div class="section-header reveal">
+      <span class="section-tag">Get In Touch</span>
+      <h2>Let's <em>Create</em> Together</h2>
+      <p class="section-desc">Have a project in mind? Let's talk.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Say Hello</h3>
+        <p>Whether it's a brand identity, a motion piece, or a wedding invite — we'd love to hear about your vision.</p>
+        <div class="contact-details">
+          <div class="contact-item"><span class="ci-icon">✉</span><span>arhamdesigns.studio@gmail.com</span></div>
+          <div class="contact-item"><span class="ci-icon">📞</span><span>+91 90961 22158</span></div>
+          <div class="contact-item"><span class="ci-icon">📍</span><span>India</span></div>
+          <div class="contact-item"><span class="ci-icon">⏱</span><span>Response within 24 hours</span></div>
+        </div>
+        <div class="social-links">
+          <a href="https://www.instagram.com/arhamdesignstudio" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+          <a href="#" class="social-btn">Behance</a>
+          <a href="#" class="social-btn">LinkedIn</a>
+        </div>
+      </div>
+      <form id="contactForm" class="contact-form reveal">
+        <div class="form-row">
+          <div class="form-group"><label>Name</label><input type="text" id="from_name" name="from_name" placeholder="Your Name" required/></div>
+          <div class="form-group"><label>Email</label><input type="email" id="from_email" name="from_email" placeholder="Your Email" required/></div>
+        </div>
+        <div class="form-group"><label>Phone</label><input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX"/></div>
+        <div class="form-group">
+          <label>Service Required</label>
+          <div class="service-chips" id="serviceChips">
+            <input type="hidden" id="service" name="service" value=""/>
+            <button type="button" class="chip" data-val="Packaging Design">📦 Packaging</button>
+            <button type="button" class="chip" data-val="Thumbnail Design">🎨 Thumbnails</button>
+            <button type="button" class="chip" data-val="Logo Design">✦ Logo</button>
+            <button type="button" class="chip" data-val="Wedding Invite">💍 Wedding Invite</button>
+            <button type="button" class="chip" data-val="Banner Design">🖼 Banners</button>
+            <button type="button" class="chip" data-val="Motion Graphics">🎬 Motion</button>
+          </div>
+        </div>
+        <div class="form-group"><label>Message</label><textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea></div>
+        <button type="submit" class="submit-btn"><span class="btn-text">Send Message</span><span class="btn-icon">→</span></button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo"><img src="images/Mainlogo.jpeg" alt="Arham Design Studio"/><p class="footer-brand">Arham Design Studio</p></div>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#work">Work</a>
+        <a href="#footage">Footage</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Arham Design Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
